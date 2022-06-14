@@ -1,5 +1,5 @@
 ## Assignment
-1. Design your portfolio website by pages. Think freely but don’t over-design it. It can be a moodboard, reference or low-fidelity whiteboard mockup. But make sure to write down components needed for each page. (button, carousel, text, etc) This exercise will allow you to organize your site scaffold.
+1. Design your portfolio website by pages. Think freely but don’t over-design it (Assume you have to build it within 3-4 weeks). It can be any format–mood board, low-fidelity mockup, wireframe– as long as it organizes the your idea. Make sure to write down elements needed for each page. (button, carousel, text, image, etc) This exercise will be a scaffold of your website.
 2. Complete Vue tutorials
 3. Create site Homepage (with site Navigation)
 
