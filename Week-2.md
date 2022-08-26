@@ -4,7 +4,6 @@ Create the rest of your portfolio site. Be prepared to present it. It should hav
 1. Home page
 2. Project page
 2. About page 
-3. Other custom pages (optional)
 
 
 ### Site
