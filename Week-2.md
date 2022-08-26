@@ -2,7 +2,7 @@
 Create the rest of your portfolio site. Be prepared to present it. It should have these pages. (or equivalent)
 
 1. Home page
-2. Project page
+2. Project pages
 2. About page 
 
 
