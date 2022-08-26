@@ -1,5 +1,5 @@
 ## Assignment
-Create the rest of your portfolio site. Be prepared to present it. It should have these pages. (or equivalent)
+Create the rest of your portfolio site. Be prepared to present it. Don't worry about making it too perfect. Consider it as a v1 prototype for your portfolio. Ideally, your site will have below pages, but if it's not ready, just describe your plan.
 
 1. Home page
 2. Project pages
