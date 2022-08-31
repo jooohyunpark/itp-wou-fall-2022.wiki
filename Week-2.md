@@ -1,12 +1,12 @@
 ## Assignment
-Create the rest of your portfolio site. Be prepared to present it. Ideally, your site will have the below pages, but it's ok even if they're not ready. Just describe your thought process and plan. (You don't have to build a full fledged website. Consider it as a v1 prototype for your portfolio.)
+Create the rest of your portfolio site. Ideally, your site will have below pages. Given the limited development time, don't be stressed to build a full-fledged site. Consider it as a v1 prototype for your portfolio.
+1. Home
+2. Project detail
+3. About
 
-1. Home page
-2. Project pages
-2. About page 
+Be prepared to present it. Don't make a deck (unless you really want) but just describe your process, result, and plan.
 
-
-### Site
+## Site
 - Add your name & link to your assignment here
 
 ## Questions
