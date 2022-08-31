@@ -5,6 +5,7 @@
 
 ### Site Design
 - Add your name & link to your assignment here
+- [name](https://github.com/jooohyunpark/itp-wou-fall-2022)
 
 ### Homepage
 - Add your name & link to your assignment here
