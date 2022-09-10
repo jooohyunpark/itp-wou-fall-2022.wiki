@@ -6,7 +6,7 @@
 - Add your name & link to your assignment here
 - [Example](https://github.com/jooohyunpark/itp-wou-fall-2022)
 
-### Homepage
+### Homepage (share your repo link)
 - Add your name & link to your repo here
 
 
