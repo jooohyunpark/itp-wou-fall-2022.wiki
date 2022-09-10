@@ -6,8 +6,8 @@ Create the rest of your portfolio site. Ideally, your site will have below pages
 
 Be prepared to present it. Don't make a deck (unless you really want) but just describe your process, result, and plan.
 
-### Site
-- Add your name & link to your assignment here
+### Site repository
+- Add your name & link to your repo here
 
 ## Questions
 - Add your questions here
