@@ -4,7 +4,7 @@ Create the rest of your portfolio site. Ideally, your site will have below pages
 2. Project detail
 3. About
 
-Be prepared to present it. Don't make a deck (unless you really want) but just describe your process, result, and plan.
+Be prepared to present it. (4 mins max) Don't make a deck (unless you really want) but just describe your process, result, and plan.
 
 ### Site repository
 - Add your name & link to your repo here
