@@ -5,6 +5,7 @@
 ### Site Design
 - Add your name & link to your assignment here
 - [Example](https://github.com/jooohyunpark/itp-wou-fall-2022)
+- [Gracy](https://gracyw.wordpress.com/website-of-you)
 
 ### Homepage (share your repository)
 - Add your name & link to your repo here
