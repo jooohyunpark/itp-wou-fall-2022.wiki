@@ -5,6 +5,7 @@ Be prepared to present it. (4 mins max) Don't make a deck (unless you really wan
 
 ### Site repository
 - Add your name & link to your repo here
+[Gracy](https://github.com/gracywhelihan/Website-of-You)
 
 ## Questions
 - Add your questions here
