@@ -9,3 +9,4 @@ Be prepared to present it. (4 mins max) Don't make a deck (unless you really wan
 
 ## Questions
 - Add your questions here
+- If you want to add p5 sketch that uses another library like p5.func where do you import that library?
